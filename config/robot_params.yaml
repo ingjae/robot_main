@@ -1,0 +1,10 @@
+robot_node:
+  ros__parameters:
+    robot_name: "my_robot"
+    max_linear_velocity: 1.0
+    max_angular_velocity: 2.0
+
+sensor_node:
+  ros__parameters:
+    publish_rate: 10.0
+    num_sensors: 5
